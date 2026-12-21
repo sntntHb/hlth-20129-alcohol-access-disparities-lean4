@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "Pure Lean 4 Formal Resolution of HLTH-20129: Intersectional Gender and Racial/Ethnic Disparities in Alcohol Misuse Service Access"
+message: "If you use this Lean 4 formalization or verification suite, please cite it as below."
+type: software
+authors:
+  - alias: sntntHb
+    name: sntntHb
+repository-code: "https://github.com/sntntHb/hlth-20129-alcohol-access-disparities-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-21"
+keywords:
+  - lean4
+  - formal-verification
+  - health-disparities
+  - alcohol-misuse
+  - intersectionality
+  - social-medicine
+  - hlth-20129

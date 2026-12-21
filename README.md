@@ -1,0 +1,18 @@
+# HLTH-20129: Formal Intersectional Disparity Theory for Alcohol Misuse Service Access (Lean 4)
+
+[![Verify Lean 4](https://github.com/sntntHb/hlth-20129-alcohol-access-disparities-lean4/actions/workflows/verify-lean4.yml/badge.svg)](https://github.com/sntntHb/hlth-20129-alcohol-access-disparities-lean4/actions/workflows/verify-lean4.yml)
+
+Machine-checked, standalone **Lean 4** (`leanprover/lean4:v4.36.0`, zero external dependencies, `Init`-only) formalization addressing **HLTH-20129** (Jennifer I. Manuel, *"The Grand Challenge of Reducing Gender and Racial/Ethnic Disparities in Service Access and Needs Among Adults with Alcohol Misuse"*, *Journal of Social Work Practice in the Addictions*, Vol. 17, Issues 1–2, pp. 10–35, 2017, `doi:10.1080/1533256x.2017.1302887`).
+
+## Main Formalized Theorems (`AlcoholAccessDisparitiesResolution.lean`)
+1. `unmet_need_access_equivalence`: Exact conservation $G/N = 1 - U/N$ and strict equivalence between access disparities and relative unmet-need excess.
+2. `intersectional_2x2_decomposition_and_threshold`: Exact $2 \times 2$ gender $\times$ race/ethnicity additive-vs-multiplicative decomposition and structural double-jeopardy threshold $\theta > a_{00}(1-r_G)(1-r_R)$.
+3. `three_stage_aud_cascade_telescoping` & `bottleneck_elasticity_dominance`: Exact 3-stage AUD service-cascade gap telescoping and strict bottleneck elasticity dominance.
+4. `inverse_care_proportional_widening_vs_targeted_closure` & `aggregate_unmet_need_reduction`: Proof that uniform proportional expansion widens absolute access gaps whereas targeted enabling investment strictly closes gaps and lowers aggregate unmet need (`finSum`).
+5. `aud_intersectional_disparity_witness`: Concrete verified `RatQ` intersectional double-jeopardy witness.
+
+## Verification
+```bash
+lean -o AlcoholAccessDisparitiesResolution.olean AlcoholAccessDisparitiesResolution.lean
+python3 verify_all.py
+```
