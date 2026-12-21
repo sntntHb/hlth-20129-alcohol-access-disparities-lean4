@@ -1,6 +1,6 @@
 # HLTH-20129: Formal Intersectional Disparity Theory for Alcohol Misuse Service Access (Lean 4)
 
-[![Verify Lean 4](https://github.com/sntntHb/hlth-20129-alcohol-access-disparities-lean4/actions/workflows/verify-lean4.yml/badge.svg)](https://github.com/sntntHb/hlth-20129-alcohol-access-disparities-lean4/actions/workflows/verify-lean4.yml)
+[![Verify Lean 4](https://github.com/sntntHb/hlth-20129-alcohol-access-disparities-lean4/actions/workflows/verify-lean4.yml/badge.svg)](https://github.com/sntntHb/hlth-20129-alcohol-access-disparities-lean4/actions/workflows/verify-lean4.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25473653.svg)](https://doi.org/10.5281/zenodo.25473653)
 
 Machine-checked, standalone **Lean 4** (`leanprover/lean4:v4.36.0`, zero external dependencies, `Init`-only) formalization addressing **HLTH-20129** (Jennifer I. Manuel, *"The Grand Challenge of Reducing Gender and Racial/Ethnic Disparities in Service Access and Needs Among Adults with Alcohol Misuse"*, *Journal of Social Work Practice in the Addictions*, Vol. 17, Issues 1–2, pp. 10–35, 2017, `doi:10.1080/1533256x.2017.1302887`).
 
@@ -16,3 +16,7 @@ Machine-checked, standalone **Lean 4** (`leanprover/lean4:v4.36.0`, zero externa
 lean -o AlcoholAccessDisparitiesResolution.olean AlcoholAccessDisparitiesResolution.lean
 python3 verify_all.py
 ```
+
+## Citation & Permanent Archive
+- **Zenodo Version DOI (`v1.0.0`):** [`10.5281/zenodo.25473653`](https://doi.org/10.5281/zenodo.25473653)
+- **Zenodo Concept DOI (all versions):** [`10.5281/zenodo.25473652`](https://doi.org/10.5281/zenodo.25473652)
