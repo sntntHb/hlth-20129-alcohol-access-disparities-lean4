@@ -1,0 +1,27 @@
+{
+  "title": "Lean 4 Mathematical Model Formalization for HLTH-20129: HLTH-20129: Formal Intersectional Disparity Theory for Alcohol Misuse Service Access (Lean 4)",
+  "description": "<p>This repository provides a machine-checked Lean 4 mathematical model formalization motivated by <strong>HLTH-20129</strong> (Jennifer I. Manuel, <em>The Grand Challenge of Reducing Gender and Racial/Ethnic Disparities in Service Access and Needs Among Adults with Alcohol Misuse</em>, <em>Journal of Social Work Practice in the Addictions</em>, Vol. 17, Issues 1–2, pp. 10–35, 2017, DOI: 10.1080/1533256x.2017.1302887). It formalizes idealized mathematical structures related to <strong>HLTH-20129: Formal Intersectional Disparity Theory for Alcohol Misuse Service Access (Lean 4)</strong>; it is a theoretical formalization and does not claim to resolve empirical, clinical, or policy open questions of the source literature.</p><p>Over an arbitrary ordered field <code>K</code>, 6 main theorems are proved: (1) <code>unmet_need_access_equivalence</code> (unmet need access equivalence) establishes <code>(NA − UA) / NA = 1 − UA / NA ∧ (UB / NB &lt; UA / NA ↔ (NA − UA) / NA &lt; (NB − UB) / NB)</code>; (2) <code>intersectional_2x2_decomposition_and_threshold</code> (intersectional 2x2 decomposition and threshold) establishes <code>a00 − a11 = (a00 − a10) + (a00 − a01) + (a10 + a01 − a00 − a11) ∧ a10 + a01 − a00 − a11 = theta − a00 · (1 − rG) · (1 − rR) ∧ (0 &lt; a10 + a01 − a00 − a11 ↔ a00 · (1 − rG) · (1 − rR) &lt; theta)</code>; (3) <code>three_stage_aud_cascade_telescoping</code> (three stage aud cascade telescoping) establishes <code>p1H · p2H · p3H − p1L · p2L · p3L = (p1H − p1L) · p2H · p3H + p1L · (p2H − p2L) · p3H + p1L · p2L · (p3H − p3L)</code>; (4) <code>bottleneck_elasticity_dominance</code> (bottleneck elasticity dominance) establishes <code>((p1 + d) · p2 · p3 − p1 · p2 · p3) − (p1 · (p2 + d) · p3 − p1 · p2 · p3) = d · (p2 − p1) · p3 ∧ p1 · (p2 + d) · p3 − p1 · p2 · p3 &lt; (p1 + d) · p2 · p3 − p1 · p2 · p3</code>; (5) <code>inverse_care_proportional_widening_vs_targeted_closure</code> (inverse care proportional widening vs targeted closure) establishes <code>(1 + lam) · aA − (1 + lam) · aB = (1 + lam) · (aA − aB) ∧ aA − aB &lt; (1 + lam) · aA − (1 + lam) · aB ∧ aA − (aB + da) = (aA − aB) − da ∧ aA − (aB + da) &lt; aA − aB</code>; (6) <code>aggregate_unmet_need_reduction</code> proves that across <code>n</code> weighted strata (<code>N(i) ≥ 0</code>, <code>∑ N(i) &gt; 0</code>), uniform per-stratum gains strictly raise the weighted aggregate (<code>finSum (fun i =&gt; N i · (1 − (a i + da i))) &lt; finSum (fun i =&gt; N i · (1 − a i))</code>). A concrete exact-rational witness <code>aud_intersectional_disparity_witness</code> over <code>RatQ</code> verifies <code>a00 = 1/5, rG = 3/4, rR = 3/5, theta = 1/25, a10 = rG·a00, a01 = rR·a00, a11 = rG·rR·a00 − theta</code> satisfying <code>a10 + a01 − a00 − a11 = 1/50 ∧ 0 &lt; a10 + a01 − a00 − a11</code>.</p><p>All proofs are machine-checked in <code>AlcoholAccessDisparitiesResolution.lean</code> (1,268 lines) using standalone, zero-import (<code>Init</code>-only) Lean 4 (<code>v4.36.0</code>) with zero <code>sorry</code>/<code>admit</code>/custom axioms (standard axioms <code>[propext, Classical.choice, Quot.sound]</code> only), cross-checked by an independent exact-rational Python verification suite (<code>verify_all.py</code>) and GitHub Actions CI. Source repository: https://github.com/sntntHb/hlth-20129-alcohol-access-disparities-lean4.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "public health",
+    "hlth",
+    "alcohol",
+    "access",
+    "disparities"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1080/1533256x.2017.1302887",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ],
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ]
+}

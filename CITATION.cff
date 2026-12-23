@@ -1,10 +1,10 @@
 cff-version: 1.2.0
-title: "Pure Lean 4 Formal Resolution of HLTH-20129: Intersectional Gender and Racial/Ethnic Disparities in Alcohol Misuse Service Access"
+title: "Lean 4 Mathematical Model Formalization for HLTH-20129: HLTH-20129: Formal Intersectional Disparity Theory for Alcohol Misuse Service Access (Lean 4)"
 message: "If you use this Lean 4 formalization or verification suite, please cite it as below."
 type: software
 authors:
-  - alias: sntntHb
-    name: sntntHb
+  - family-names: "Takeyama"
+    given-names: "Keito"
 repository-code: "https://github.com/sntntHb/hlth-20129-alcohol-access-disparities-lean4"
 license: MIT
 version: "1.0.0"
